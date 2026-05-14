@@ -1,0 +1,192 @@
+/* PAGE */
+.adminblog-list-page {
+  padding: 24px;
+  width: 100%;
+}
+
+.adminblog-list-page h1 {
+  color: #0858aa;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* LIST */
+.adminblog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CARD */
+.adminblog-card {
+  background: #ffffff;
+
+  border: 1px solid #ededed;
+  border-radius: 4px;
+
+  padding: 18px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  transition: 0.2s ease;
+}
+
+.adminblog-card:hover {
+  border-color: #d7dce2;
+}
+
+/* LEFT */
+.adminblog-card-left {
+  cursor: pointer;
+  flex: 1;
+}
+
+.adminblog-card-left h3 {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* META */
+.adminblog-meta {
+  color: #0858aa;
+  font-size: 13px;
+  font-weight: 600;
+
+  margin-bottom: 8px;
+}
+
+/* EXCERPT */
+.adminblog-excerpt {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+
+  max-width: 800px;
+}
+
+/* ACTIONS */
+.adminblog-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ICON BUTTONS */
+.adminblog-actions svg {
+  width: 36px;
+  height: 36px;
+
+  padding: 7px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+/* EDIT */
+.adminblog-actions svg:first-child {
+  background: rgba(8, 88, 170, 0.08);
+  color: #0858aa;
+}
+
+.adminblog-actions svg:first-child:hover {
+  background: #0858aa;
+  color: #fff;
+}
+
+/* DELETE */
+.delete-icon {
+  background: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+}
+
+.delete-icon:hover {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* MODAL OVERLAY */
+.adminblog-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+/* MODAL */
+.adminblog-modal {
+  width: 340px;
+
+  background: #fff;
+  border-radius: 4px;
+
+  padding: 24px;
+
+  text-align: center;
+}
+
+.adminblog-modal h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.adminblog-modal p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* MODAL ACTIONS */
+.adminblog-modal-actions {
+  display: flex;
+  gap: 10px;
+
+  margin-top: 22px;
+}
+
+.adminblog-modal-actions button {
+  flex: 1;
+
+  border: none;
+  border-radius: 4px;
+
+  padding: 10px;
+
+  cursor: pointer;
+
+  font-weight: 500;
+
+  transition: 0.2s ease;
+}
+
+/* CANCEL */
+.adminblog-modal-actions button:first-child {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.adminblog-modal-actions button:first-child:hover {
+  background: #e5e7eb;
+}
+
+/* DELETE */
+.delete-btn {
+  background: #ef4444 !important;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626 !important;
+}

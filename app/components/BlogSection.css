@@ -1,0 +1,263 @@
+.blog-wrapper {
+  width: 100%;
+  background: #fff;
+  padding: 90px 20px;
+  display: flex;
+  justify-content: center;
+     font-family: "Poppins", sans-serif;
+}
+
+.blog-container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* HEADER */
+.blog-badge {
+  display: inline-block;
+  background: #e6f2eb;
+  color: #145c2a;
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.blog-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.blog-head h2 {
+  font-size: 50px;
+  font-weight: 700;
+  color: #000; 
+}
+
+.blog-head h2 span {
+  background: linear-gradient(135deg, #d4b72a, #d4af37, #a67c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* VIEWPORT */
+.blog-viewport {
+  overflow: hidden;
+}
+
+/* TRACK */
+.blog-track {
+  display: flex;
+  gap: 20px;
+  will-change: transform;
+}
+
+.blog-card {
+  flex: 0 0 calc(33.33% - 14px);
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: 0.3s;
+  border: 1px solid #ededed;
+
+  display: flex;          /* ✅ important */
+  flex-direction: column; /* stack content */
+}
+.blog-card:hover{
+    cursor: pointer;
+}
+
+/* IMAGE */
+.blog-img {
+  position: relative;
+  width: 100%;
+  height: 250px;
+}
+
+.blog-img img {
+  object-fit: cover;
+}
+
+/* DATE OVERLAY */
+.blog-date {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.blog-content {
+  padding: 15px;
+  text-align: left;
+
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* ✅ takes remaining space */
+}
+
+.blog-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333; 
+}
+
+.blog-content p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 10px; 
+}
+
+/* NAV */
+.blog-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.blog-nav button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background:#2c3920; 
+  cursor: pointer;
+  display: flex;
+  color: #fff; 
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.blog-nav button:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .blog-card {
+    flex: 0 0 80%;
+  }
+
+  .blog-head h2 {
+    font-size: 28px;
+  }
+}
+.read-more {
+  margin-top: auto;   /* 🔥 THIS is the key fix */
+  font-size: 16px;
+  font-weight: 600;
+  color: #d4af37;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.read-more span {
+  transition: 0.3s;
+}
+
+.read-more:hover {
+  color: #a67c00;
+}
+
+.read-more:hover span {
+  transform: translateX(4px);
+}
+
+@media (max-width: 1000px) {
+
+  .blog-wrapper {
+    padding: 70px 20px;
+  }
+
+  .blog-head h2 {
+    font-size: 32px;
+  }
+
+  .blog-card {
+    flex: 0 0 calc(50% - 10px); /* 2 cards */
+  }
+
+  .blog-img {
+    height: 220px;
+  }
+
+}
+@media (max-width: 900px) {
+
+  .blog-wrapper {
+    padding: 70px 20px; /* match highlights */
+  }
+
+  /* HEADER (same as highlights) */
+  .blog-head h2 {
+    font-size: 28px;
+  }
+
+  .blog-badge {
+    font-size: 15px;
+  }
+
+  /* ❌ REMOVE SLIDER */
+  .blog-viewport {
+    overflow: visible;
+  }
+
+  .blog-track {
+    display: flex;
+    flex-direction: column; /* 🔥 stack */
+    gap: 18px;
+    transform: none !important; /* stop GSAP */
+  }
+
+  /* FULL WIDTH CARDS */
+  .blog-card {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .blog-img {
+    height: 200px;
+  }
+
+  /* TEXT (match highlights scale) */
+  .blog-content h3 {
+    font-size: 18px;
+  }
+
+  .blog-content p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .read-more {
+    font-size: 14px;
+  }
+
+  /* ❌ HIDE NAV */
+  .blog-nav {
+    display: none;
+  }
+
+}
+@media (max-width: 480px) {
+
+  .blog-head h2 {
+    font-size: 26px;
+  }
+
+  .blog-img {
+    height: 180px;
+  }
+
+}

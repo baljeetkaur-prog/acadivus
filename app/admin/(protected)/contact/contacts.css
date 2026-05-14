@@ -1,0 +1,73 @@
+/* PAGE */
+.contacts-page {
+  padding: 24px;
+  width: 100%;
+}
+
+.contacts-page h1 {
+  color: #0858aa;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* WRAPPER */
+.contacts-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+
+  background: #fff;
+  border: 1px solid #ededed;
+  border-radius: 4px;
+}
+
+/* TABLE */
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+/* HEAD */
+.contacts-table thead {
+  background: #f8fafc;
+}
+
+.contacts-table th {
+  text-align: left;
+
+  padding: 14px 16px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  color: #0858aa;
+
+  border-bottom: 1px solid #ededed;
+
+  white-space: nowrap;
+}
+
+/* BODY */
+.contacts-table td {
+  padding: 14px 16px;
+
+  font-size: 14px;
+  color: #374151;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  vertical-align: top;
+
+  line-height: 1.6;
+}
+
+/* HOVER */
+.contacts-table tbody tr:hover {
+  background: #f9fbff;
+}
+
+/* LAST ROW */
+.contacts-table tbody tr:last-child td {
+  border-bottom: none;
+}

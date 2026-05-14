@@ -1,0 +1,71 @@
+/* GRID */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.dashboard-card {
+  background: #ffffff;
+  border: 1px solid #ededed;
+
+  border-radius: 4px;
+  padding: 18px 20px;
+
+  position: relative;
+  transition: 0.25s ease;
+
+  overflow: hidden;
+}
+
+/* TOP ACCENT */
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  height: 4px;
+  width: 100%;
+
+  background: linear-gradient(
+    90deg,
+    #0858aa,
+    #84b83a
+  );
+}
+
+/* HOVER */
+.dashboard-card:hover {
+  cursor: pointer;
+}
+
+/* TITLE */
+.dashboard-card h3 {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* COUNT */
+.dashboard-card p {
+  font-size: 28px;
+  font-weight: 600;
+  color: #0858aa;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}

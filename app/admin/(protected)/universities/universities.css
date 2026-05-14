@@ -1,0 +1,310 @@
+.uni-page {
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  background: #f6f9fc;
+  min-height: 100vh;
+  color: #1a1a1a;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px; /* 👈 controls ALL vertical spacing */
+}
+
+.uni-page h1 {
+  margin-bottom: 6px;
+  color: #0858aa;
+  font-weight: 700;
+}
+/* Inputs + Select */
+.uni-page input,
+.uni-page select,
+.uni-page textarea {
+  width: 100%;
+  padding: 11px 12px;
+  margin-bottom: 0;
+
+  border: 1px solid #ededed;
+  border-radius: 4px;
+
+  background: #fff;
+  outline: none;
+
+  font-size: 14px;
+}
+
+.uni-page input:focus,
+.uni-page select:focus,
+.uni-page textarea:focus {
+ outline: none; 
+}
+
+/* Buttons */
+.uni-page button {
+  padding: 10px 16px;
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  background: #0858aa;
+  color: #fff;
+  font-weight: 500;
+
+  transition: all 0.2s ease;
+}
+
+.uni-page button:hover {
+  background: #064a91;
+}
+
+.create-btn {
+  background: #84b83a !important;
+  width: fit-content;
+  align-self: flex-start;
+  padding: 12px 22px;
+}
+
+.create-btn:hover {
+  background: #6fa22f !important;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  background: #fff;
+  padding: 5px 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+
+  margin-bottom: 10px;
+
+  overflow-x: auto;
+}
+.toolbar button {
+  background: #fff;
+  color: #1f2937;
+
+  border: 1px solid #ededed;
+
+  padding: 6px 10px;
+  font-size: 13px;
+
+  transition: all 0.2s ease;
+}
+
+.toolbar button:hover {
+  border-color: #0858aa;
+  color: #0858aa;
+  background: #f9fbff;
+}
+.toolbar button:hover {
+  background: #0858aa;
+  color: #fff;
+}
+.faq-box {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.faq-box label {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+}
+.add-faq-btn {
+  width: fit-content;
+  padding: 6px 12px;
+  font-size: 13px;
+
+  background: #0858aa;
+  color: white;
+
+  border-radius: 4px;
+  border: 1px solid #0858aa;
+
+  margin-top: 1px;
+  margin-bottom: 2px; 
+}
+
+.add-faq-btn:hover {
+  background: #064a91;
+}
+
+.editor-box {
+  min-height: 600px;
+
+  border: 1px solid #ededed;
+  padding: 16px;
+  border-radius: 4px;
+
+  background: #fff;
+
+  outline: none;
+  line-height: 1.7;
+  font-size: 15px;
+
+  transition: 0.2s ease;
+
+  width: 100%;
+  max-width: 100%;
+
+  overflow-wrap: break-word;
+  word-break: break-word;
+
+  overflow-x: auto;
+}
+
+
+/* Headings inside editor */
+.editor-box h1 { font-size: 2rem; font-weight: 700 }
+.editor-box h2 { font-size: 1.6rem; font-weight: 700; }
+.editor-box h3 { font-size: 1.3rem; font-weight: 600; }
+.editor-box h4,
+.editor-box h5,
+.editor-box h6 { font-weight: 600; }
+
+/* Lists */
+.editor-box ul,
+.editor-box ol {
+  padding-left: 40px;
+  margin: 10px 0;
+}
+
+.editor-box li {
+  margin: 4px 0;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 0; /* removed big spacing */
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280; /* grey */
+}
+.toolbar button {
+  background: #ffffff;
+  color: #1f2937;
+
+  border: 1px solid #ededed;
+
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+
+  transition: all 0.2s ease;
+}
+
+.toolbar button:hover {
+  border-color: #0858aa;
+  color: #0858aa;
+  background: #f9fbff;
+}
+.faq-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0858aa;
+  margin: 0;
+}
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0858aa;
+  margin: 0;
+}
+.editor-box ul {
+  list-style-type: disc !important;
+  padding-left: 24px !important;
+  margin: 12px 0 !important;
+}
+
+.editor-box ol {
+  list-style-type: decimal !important;
+  padding-left: 24px !important;
+  margin: 12px 0 !important;
+}
+
+.editor-box li {
+  display: list-item !important;
+  margin-bottom: 6px;
+}
+.image-preview {
+  width: 180px;
+  height: 120px;
+
+  object-fit: cover;
+
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+
+  margin-top: 10px;
+
+  background: #fff;
+}
+
+.logo-preview {
+  width: 100px;
+  height: 100px;
+
+  object-fit: contain;
+
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+
+  padding: 10px;
+  background: #fff;
+
+  margin-top: 10px;
+}
+
+.secondary-preview-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 10px;
+}
+.preview-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: 10px;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+
+  width: 24px;
+  height: 24px;
+  border: none;
+
+  background: #ef4444 !important;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  line-height: 1;
+}
+
+.remove-image-btn:hover {
+  background: #dc2626 !important;
+  transform: scale(1.05);
+}

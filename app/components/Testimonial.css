@@ -1,0 +1,284 @@
+.test-wrapper {
+  width: 100%;
+  background: #fffdf2;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+     font-family: "Poppins", sans-serif;
+}
+
+.test-container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+}
+
+/* HEADER */
+.test-badge {
+  display: inline-block;
+  background: #e6f2eb;
+  color: #2c3920; 
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.test-head h2 {
+  font-size: 50px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.test-head h2 span {
+  background: linear-gradient(135deg, #d4b72a, #d4af37, #a67c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.test-head p {
+  color: #555;
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+/* GRID */
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.test-card {
+  flex: 0 0 calc(50% - 10px);
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+
+  display: flex;              /* ✅ key */
+  flex-direction: column;     /* stack properly */
+  height: 100%;               /* equal height behavior */
+}
+
+/* TOP */
+.test-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.test-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  position: relative;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.test-user h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333; 
+  font-weight: 600;
+  line-height: 1.1; /* 👈 tighter */
+}
+
+
+.test-user span {
+  font-size: 14px;
+  margin-top:0; 
+  color: #777;
+}
+
+.quote {
+  color: #d4af37;
+  font-size: 30px;
+}
+
+.test-text {
+  margin: 18px 0;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.6;
+
+  flex-grow: 1;     /* 🔥 takes available space */
+  min-height: 50px; /* optional: keeps uniform look */
+}
+
+/* DIVIDER */
+.divider {
+  height: 1px;
+  background: #eee;
+  margin: 15px 0;
+}
+.test-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: auto; /* 🔥 pushes bottom to same place */
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags span {
+  font-size: 13px;
+  background: #eaf6ee;
+  color:#2c3920; 
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+/* STARS */
+.stars {
+  color: #f5c518;
+  display: flex;
+  gap: 2px;
+}
+
+/* NAV BUTTONS */
+.test-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+.test-nav button {
+  background:#2c3920; 
+  border: 1px solid #ddd;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #fff; 
+
+  display: flex;            /* ✅ important */
+  align-items: center;      /* vertical center */
+  justify-content: center;  /* horizontal center */
+  padding: 0;               /* remove default shift */
+  line-height: 1;           /* removes icon baseline shift */
+}
+.test-nav button svg {
+  display: block;   /* removes inline icon baseline issue */
+  font-size: 16px;  /* consistent icon sizing */
+}
+.test-nav button:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .test-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .test-head h2 {
+    font-size: 28px;
+  }
+}
+.test-slider-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.test-track {
+  display: flex;
+  gap: 20px;
+  will-change: transform;
+}
+
+.test-card {
+  flex: 0 0 calc(50% - 10px); /* 2 cards visible */
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+}
+@media (max-width: 900px) {
+
+  .test-wrapper {
+    padding: 70px 20px; /* match highlights */
+  }
+
+  /* HEADER (same as highlights) */
+  .test-head h2 {
+    font-size: 28px;
+  }
+
+  .test-head p {
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+
+  .test-badge {
+    font-size: 15px;
+  }
+
+  /* ❌ REMOVE SLIDER BEHAVIOR */
+  .test-slider-viewport {
+    overflow: visible;
+  }
+
+  .test-track {
+    display: flex;
+    flex-direction: column;  /* 🔥 stack cards */
+    gap: 18px;
+    transform: none !important; /* 🔥 stop GSAP shift */
+  }
+
+  /* CARD FULL WIDTH */
+  .test-card {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 18px;
+  }
+
+  /* TEXT (match highlights scale) */
+  .test-user h4 {
+    font-size: 16px;
+  }
+
+  .test-user span {
+    font-size: 13px;
+  }
+
+  .test-text {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .tags span {
+    font-size: 12px;
+  }
+
+  /* ❌ HIDE NAV BUTTONS */
+  .test-nav {
+    display: none;
+  }
+
+}
+@media (max-width: 480px) {
+
+  .test-head h2 {
+    font-size: 26px;
+  }
+
+  .test-card {
+    padding: 16px;
+  }
+
+}

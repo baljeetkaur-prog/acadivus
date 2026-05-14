@@ -1,0 +1,62 @@
+.destTop-countries {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 999px;
+  border: 1px solid #ededed;
+  margin-bottom: 40px;
+}
+
+/* BUTTON */
+.destTop-countryBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: #f7f7f7;
+  padding: 8px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+  transition: 0.3s;
+}
+
+/* FLAG */
+.destTop-flag {
+  border-radius: 3px;
+  object-fit: cover;
+  width: 35px;
+}
+
+/* ACTIVE STATE */
+.destTop-countryBtn.active {
+  background: linear-gradient(
+    135deg,
+    #d4b72a 0%,
+    #d4af37 40%,
+    #a67c00 100%
+  );
+  color: #fff;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 600px) {
+  .destTop-countries {
+    gap: 10px;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .destTop-countryBtn {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+
+  .destTop-flag {
+    width: 22px;
+  }
+}

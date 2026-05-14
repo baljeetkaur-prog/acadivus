@@ -1,0 +1,425 @@
+
+
+.carousel {
+  width: 100%;
+  background: #fffdf2;
+  display: flex;
+  justify-content: center;
+  padding: 120px 20px 100px;
+    position: relative;
+      font-family: "Poppins", sans-serif;
+    overflow: visible; 
+}
+
+.carousel-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* LEFT */
+.carousel-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.carousel-left h1 {
+  font-size: 65px;
+  color: #111;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #019e67;
+}
+
+.carousel-left p {
+  margin-top: 18px;
+  font-size: 20px;
+  color: #333;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* BOTTOM */
+.carousel-bottom {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* BUTTON */
+.btn-primary {
+  background: linear-gradient(135deg, #d4b72a, #d4af37, #a67c00);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 17px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-icon {
+  font-size: 17px;
+}
+
+/* SOCIAL PROOF */
+.social-proof {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* AVATARS */
+.avatars {
+  display: flex;
+  align-items: center;
+}
+
+.avatars img {
+  border-radius: 50%;
+  border: 1px solid #fff;
+  margin-left: -12px;
+  width: 50px;
+}
+
+.avatars img:first-child {
+  margin-left: 0;
+}
+
+/* RATING */
+.rating {
+  display: flex;
+  flex-direction: column;
+}
+
+.rating-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  color: #f5b50a;
+}
+
+.score {
+  margin-left: 8px;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* RIGHT */
+.carousel-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 370px;
+  height: 370px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gold-circle {
+  position: absolute;
+  width: 390px;
+  height: 390px;
+  background: radial-gradient(circle, #fff1b8, #f2d06b, #d4af37);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.hero-img {
+  position: relative;
+  z-index: 2;
+  object-fit: contain;
+}
+
+/* BADGE */
+.top-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  border-radius: 50px;
+  position: relative;
+  background: #fffdf2;
+  margin-bottom: 15px;
+  z-index: 1;
+}
+
+.top-badge::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 50px;
+  background: linear-gradient(
+    90deg,
+    #fff1b8,
+    #f2d06b,
+    #d4af37,
+    #a67c00,
+    #fff1b8
+  );
+  background-size: 300% 100%;
+  animation: moveBorder 2.5s linear infinite;
+  z-index: -1;
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+@keyframes moveBorder {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+  .carousel {
+    padding: 80px 20px 40px;
+  }
+
+  .carousel-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .carousel-left {
+    order: 1;
+    align-items: center;
+  }
+
+  .carousel-right {
+    order: 2;
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .carousel-left h1 {
+    font-size: 36px;
+  }
+
+  .carousel-left p {
+    font-size: 16px;
+    max-width: 100%;
+  }
+
+  .carousel-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .social-proof {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* ⭐ FIXED PART */
+  .rating {
+    display: flex;
+    flex-direction: column;   /* TITLE on top */
+    align-items: center;
+    text-align: center;
+  }
+
+  .stars {
+    display: flex;
+    justify-content: center;
+    margin-top: 4px;
+  }
+
+  /* IMAGE SCALE */
+  .image-wrapper {
+    width: 280px;
+    height: 280px;
+  }
+
+  .gold-circle {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-img {
+    width: 220px !important;
+    height: auto !important;
+  }
+}
+/* COUNTRY STRIP (OVERLAY) */
+.country-strip {
+  width: 100%;
+  position: absolute;
+  bottom: -40px; /* half outside */
+  left: 0;
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* TRACK */
+.country-track {
+  display: flex;
+  gap: 30px;
+  width: max-content;
+  animation: scrollCountries 20s linear infinite;
+}
+
+.country-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  position: relative;
+  overflow: hidden;
+
+  width: 180px;
+  flex: 0 0 auto;
+
+  background: #ffffff;
+  padding: 12px 16px;
+  border-radius: 999px;
+
+  border: 1px solid #ededed;
+
+  box-shadow:
+    0 3px 8px rgba(0,0,0,0.04),
+    inset 0 1px 0 rgba(255,255,255,0.8);
+
+  font-weight: 600;
+}
+.country-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.9),
+    rgba(255,255,255,0)
+  );
+
+  border-radius: 999px;
+  pointer-events: none;
+}
+.country-card span {
+  flex: 1;                 /* takes remaining space */
+  text-align: left;        /* stays on right side of flag */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #000; 
+}
+/* FLAG */
+.country-card img {
+  border-radius: 3px;
+  width: 40px; 
+}
+
+/* ANIMATION */
+@keyframes scrollCountries {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 900px) {
+
+  /* COUNTRY STRIP POSITION */
+  .country-strip {
+    bottom: -80px; /* slightly less overflow on mobile */
+  }
+
+  /* TRACK */
+  .country-track {
+    gap: 16px;
+    animation: scrollCountries 28s linear infinite; /* slower = smoother */
+  }
+
+  /* CARD */
+  .country-card {
+    width: 140px; /* smaller cards */
+    padding: 8px 12px;
+    gap: 8px;
+
+    border-radius: 999px;
+
+    box-shadow:
+      0 2px 6px rgba(0,0,0,0.04),
+      inset 0 1px 0 rgba(255,255,255,0.8);
+  }
+
+  /* TEXT */
+  .country-card span {
+    font-size: 13px;
+  }
+
+  /* FLAG */
+  .country-card img {
+
+    object-fit: cover;
+  }
+}
+@media (max-width: 900px) {
+  .carousel {
+    padding-bottom: 140px;
+  }
+}
+@media (max-width: 900px) {
+  .carousel {
+    padding: 80px 20px 160px; /* ⬅️ increase bottom padding */
+  }
+}
+.flagname{
+  color: #000; 
+}
+@media (max-width: 900px) {
+
+  .carousel {
+    padding: 80px 20px 120px; /* balanced bottom space */
+    background: #fffdf2; /* FORCE background consistency */
+  }
+
+  .country-strip {
+    bottom: -50px; /* bring it up */
+    background: #fffdf2; /* IMPORTANT FIX */
+  }
+
+}
+body {
+  background: #fffdf2;
+}

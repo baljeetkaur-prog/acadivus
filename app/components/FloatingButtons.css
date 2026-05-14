@@ -1,0 +1,237 @@
+.floating-buttons {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999;
+  align-items: center;
+}
+
+/* Generic button styles */
+.floating-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  border: none;
+  position: relative;
+  overflow: visible; /* ensure ripples are visible outside */
+}
+
+/* WhatsApp button solid green and animated */
+.whatsapp-btn {
+  background-color: #25D366; /* WhatsApp green */
+  color: white;
+  animation: bounceShake 3s infinite; /* slower than 1.5s */
+}
+
+/* Filled rings around WhatsApp */
+.whatsapp-btn .ring-ring {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  top: 0;
+  left: 0;
+  background-color: rgba(37, 211, 102, 0.3); /* filled, semi-transparent */
+  animation: ringPulse 4s infinite; /* slower than 2s */
+  pointer-events: none;
+}
+
+.whatsapp-btn .ring2 {
+  animation-delay: 2s; /* delayed to match slower animation */
+}
+
+/* Scroll to top button gradient */
+.scroll-btn {
+  background: linear-gradient(20deg, #be60ff, #6131e8);
+}
+
+.scroll-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Animation for slower bounce + shake WhatsApp icon */
+@keyframes bounceShake {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  15% { transform: translateY(-5px) rotate(-10deg); }
+  30% { transform: translateY(0px) rotate(10deg); }
+  45% { transform: translateY(-5px) rotate(-10deg); }
+  60% { transform: translateY(0px) rotate(10deg); }
+  75% { transform: translateY(-3px) rotate(-5deg); }
+  90% { transform: translateY(0px) rotate(5deg); }
+}
+
+/* Rings expanding and fading (filled) */
+@keyframes ringPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+/* Scroll-to-top vertical button */
+.scroll-vertical-btn {
+  width: 60px;   /* same as WhatsApp button */
+  height: 60px;  /* same as WhatsApp button */
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  overflow: visible;
+  z-index: 9999;
+  /* remove any rotation here */
+  margin-top: 20px; /* optional spacing from WhatsApp */
+  margin-bottom: 30px; 
+  margin-left: 20px; 
+}
+
+.vertical-text {
+  font-weight: 700;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  transform: rotate(-90deg); /* rotate text */
+  transform-origin: center bottom;
+}
+.vertical-text .arrow-icon {
+  margin-left: 10px;
+  margin-top: 3px; 
+  font-size: 16px;
+  transform: rotate(90deg); /* counter-rotate arrow */
+  position: relative;
+  top: 0;
+}
+
+/* Gradient text for scroll button */
+.vertical-text span.scroll-text {
+background: linear-gradient(
+  90deg,
+  #5c4500 0%,
+  #7a5a00 20%,
+  #a67c00 40%,
+  #d4af37 55%,
+  #8c6a00 75%,
+  #4d3900 100%
+);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+.vertical-text .arrow-icon {
+  margin-left: 8px;
+  font-size: 16px;
+  transform: rotate(90deg); /* counter-rotate arrow */
+  color: #a67c00; /* arrow color */
+  position: relative;
+  top: 0;
+}
+@media (max-width: 768px) {
+  .floating-buttons {
+    right: 10px;  /* reduce the right spacing for mobiles */
+    gap: 10px;    /* optional smaller gap for compact layout */
+  }
+}
+/* Mobile adjustments for floating buttons */
+@media (max-width: 768px) {
+  .floating-buttons {
+    right: 10px;       /* closer to screen edge */
+    gap: 8px;          /* smaller gap */
+    align-items: flex-end; /* align buttons right */
+  }
+
+  /* Shrink the buttons */
+  .floating-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+  }
+
+  /* Adjust WhatsApp rings */
+  .whatsapp-btn .ring-ring {
+    width: 45px;
+    height: 45px;
+  }
+
+  /* Scroll-to-top button adjustments */
+  .scroll-vertical-btn {
+    width: 45px;
+    height: 45px;
+    margin-top: 10px;     /* smaller top spacing from WhatsApp */
+
+  }
+
+  /* Vertical text adjustments */
+  .vertical-text {
+    font-size: 12px;
+  }
+
+  .vertical-text .arrow-icon {
+    font-size: 14px;
+    margin-left: 5px;
+  }
+}
+@media (max-width: 768px) {
+  .floating-buttons {
+    right: 10px;       /* edge spacing */
+    gap: 20px;          /* smaller gap between buttons */
+    align-items: flex-end; /* keep buttons right-aligned */
+  }
+
+  /* Shrink the buttons */
+  .floating-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+  }
+
+  /* Adjust WhatsApp rings */
+  .whatsapp-btn .ring-ring {
+    width: 45px;
+    height: 45px;
+  }
+
+  /* Scroll-to-top button adjustments */
+  .scroll-vertical-btn {
+    width: 45px;
+    height: 45px;
+    margin-top: 15px;       /* top spacing from WhatsApp */
+    margin-left: 20px;       /* add some left space so it lines up with WhatsApp */
+    padding-left: 20px; 
+  }
+
+  /* Vertical text adjustments */
+  .vertical-text {
+    font-size: 14px;
+  }
+
+  .vertical-text .arrow-icon {
+    font-size: 14px;
+    margin-left: 8px;
+    margin-top:2px; 
+  }
+}
+.scroll-vertical-btn.light-mode .vertical-text span.scroll-text {
+  background: none !important;
+  -webkit-background-clip: unset;
+  -webkit-text-fill-color: white !important;
+  color: white !important;
+}
+
+.scroll-vertical-btn.light-mode .arrow-icon {
+  color: white !important;
+}

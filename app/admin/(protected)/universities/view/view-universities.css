@@ -1,0 +1,194 @@
+/* PAGE */
+.view-uni-page {
+  padding: 24px;
+  width: 100%;
+}
+
+.view-uni-page h1 {
+  color: #0858aa;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* LIST */
+.uni-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CARD */
+.uni-card {
+  background: #ffffff;
+
+  border: 1px solid #ededed;
+  border-radius: 4px;
+
+  padding: 18px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  transition: 0.2s ease;
+}
+
+.uni-card:hover {
+  border-color: #d7dce2;
+}
+
+/* LEFT */
+.uni-card-left {
+  cursor: pointer;
+  flex: 1;
+}
+
+.uni-card-left h3 {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.uni-country {
+  color: #0858aa;
+  font-size: 13px;
+  font-weight: 600;
+
+  text-transform: uppercase;
+
+  margin-bottom: 8px;
+}
+
+.uni-excerpt {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+
+  max-width: 800px;
+}
+
+/* ACTIONS */
+.uni-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.edit-btn,
+.delete-btn {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  border-radius: 4px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+/* EDIT */
+.edit-btn {
+  background: rgba(8, 88, 170, 0.08);
+  color: #0858aa;
+}
+
+.edit-btn:hover {
+  background: #0858aa;
+  color: #fff;
+}
+
+/* DELETE */
+.delete-btn {
+  background: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* MODAL */
+.delete-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+.delete-modal {
+  width: 340px;
+
+  background: #fff;
+  border-radius: 4px;
+
+  padding: 24px;
+
+  text-align: center;
+}
+
+.delete-modal h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.delete-modal p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* MODAL ACTIONS */
+.delete-actions {
+  display: flex;
+  gap: 10px;
+
+  margin-top: 22px;
+}
+
+.cancel-btn,
+.confirm-delete-btn {
+  flex: 1;
+
+  border: none;
+  border-radius: 4px;
+
+  padding: 10px;
+
+  cursor: pointer;
+
+  font-weight: 500;
+
+  transition: 0.2s ease;
+}
+
+.cancel-btn {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.cancel-btn:hover {
+  background: #e5e7eb;
+}
+
+.confirm-delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.confirm-delete-btn:hover {
+  background: #dc2626;
+}

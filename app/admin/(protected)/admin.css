@@ -1,0 +1,283 @@
+/* LAYOUT */
+.admin-layout {
+  display: flex;
+  align-items: stretch;
+
+  min-height: 100vh;
+
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa;
+}
+
+.admin-sidebar {
+  width: 240px;
+  background: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px;
+
+  border-right: 1px solid #ededed;
+
+  min-height: 100vh;
+}
+/* LOGO */
+.sidebar-logo {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.sidebar-logo img {
+  height: 45px;
+}
+
+/* NAV */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  flex: 1;
+}
+
+/* NAV BUTTONS */
+
+/* SIDEBAR BUTTON LAYOUT */
+.sidebar-nav button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: transparent;
+  border: none;
+
+  color: #333;
+  padding: 10px 12px;
+
+  cursor: pointer;
+  border-radius: 4px;
+
+  transition: 0.2s ease;
+  font-size: 14px;
+}
+
+/* HOVER */
+.sidebar-nav button:hover {
+  background: rgba(8, 88, 170, 0.06);
+  color: #0858aa;
+}
+
+/* ACTIVE */
+.sidebar-nav .active {
+  background: #0858aa;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* CHEVRON ICON */
+.chevron {
+  color: #84b83a; /* GREEN BRAND */
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* ACTIVE STATE ICON FIX */
+.sidebar-nav .active .chevron {
+  color: #ffffff;
+}
+/* LOGOUT */
+.logout-btn {
+  background: #84b83a;
+  color: white;
+
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+
+  cursor: pointer;
+  font-weight: 500;
+
+  margin-top: auto;
+
+  transition: 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #76a832;
+}
+
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+  background: #f8f9fa;
+
+  min-width: 0; /* IMPORTANT */
+}
+/* TOPBAR */
+.admin-topbar {
+  height: 60px;
+  background: #ffffff;
+
+  border-bottom: 1px solid #ededed;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 20px;
+}
+
+/* TITLE (optional branding feel) */
+.admin-topbar h2 {
+  color: #333;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* CONTENT */
+.admin-content {
+  padding: 24px;
+}
+
+.admin-content h1 {
+  margin-bottom: 20px;
+  color: #0858aa;
+  font-weight: 600;
+  font-size:22px; 
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  border: 1px solid #ededed;
+
+  border-radius: 4px;
+  padding: 18px 20px;
+
+
+  position: relative;
+  transition: 0.25s ease;
+
+  overflow: hidden;
+}
+
+/* top gradient accent */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  height: 4px;
+  width: 100%;
+
+  background: linear-gradient(90deg, #0858aa, #84b83a);
+}
+
+/* hover effect */
+.card:hover {
+ cursor: pointer; 
+}
+
+/* title */
+.card h3 {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* number */
+.card p {
+  font-size: 28px;
+  font-weight: 600;
+  color: #0858aa;
+  margin: 0;
+}
+
+/* TOP ACCENT LINE (BLUE → GREEN BRAND GRADIENT) */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  height: 4px;
+  width: 100%;
+
+  border-radius: 12px 12px 0 0;
+
+  background: linear-gradient(90deg, #0858aa, #84b83a);
+}
+
+
+/* PROFILE WRAPPER */
+.profile-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* AVATAR ICON */
+.avatar {
+  cursor: pointer;
+  color: #0858aa;
+  display: flex;
+  align-items: center;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+
+  background: #fff;
+  border: 1px solid #ededed;
+
+  border-radius: 4px;
+  width: 200px;
+
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+  z-index: 999;
+}
+
+
+.dropdown button {
+  display: flex;
+  align-items: center;
+
+  padding: 10px 12px;
+  background: none;
+  border: none;
+
+  text-align: left;
+  cursor: pointer;
+
+  font-size: 14px;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.dropdown button svg {
+  color: #76a832; /* brand blue for icons */
+  font-size: 14px;
+}
+
+.dropdown button:hover {
+  background: #f5f6f7;
+}
